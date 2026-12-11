@@ -2,9 +2,9 @@
 
 # game-design-portfolio
 
-杨雨霖的游戏战斗策划简历与作品 · 方向：动作类 / 射击类
+杨雨霖的游戏战斗策划简历与作品 · 方向：射击类
 
-[![方向](https://img.shields.io/badge/%E6%96%B9%E5%90%91-%E6%88%98%E6%96%97%E7%AD%96%E5%88%92%20%C2%B7%20%E5%8A%A8%E4%BD%9C%20%2F%20%E5%B0%84%E5%87%BB-0E8A16?style=flat-square)](./resume/杨雨霖-简历-战斗策划.pdf)
+[![方向](https://img.shields.io/badge/%E6%96%B9%E5%90%91-%E6%88%98%E6%96%97%E7%AD%96%E5%88%92%20%C2%B7%20%E5%B0%84%E5%87%BB%E7%B1%BB-0E8A16?style=flat-square)](./resume/杨雨霖-简历-战斗策划.pdf)
 [![UNSW](https://img.shields.io/badge/UNSW-Computer%20Science-yellow?style=flat-square)](https://www.unsw.edu.au/)
 [![GitHub](https://img.shields.io/badge/GitHub-Anthonyz5527083-181717?style=flat-square&logo=github)](https://github.com/Anthonyz5527083)
 
@@ -18,7 +18,7 @@
 
 | 文件 | 内容 |
 |---|---|
-| [resume/杨雨霖-简历-战斗策划.pdf](resume/杨雨霖-简历-战斗策划.pdf) | 战斗策划版（动作类 / 射击类），一页 |
+| [resume/杨雨霖-简历-战斗策划.pdf](resume/杨雨霖-简历-战斗策划.pdf) | 战斗策划版（射击类），一页 |
 
 ## 🗂 作品
 
